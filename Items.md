@@ -11,4 +11,4 @@
 | |Decoration|
 |----|----|
 |<img src="images/icon-chain-link.png" />|[[Chain Link]]|
-|<img src="images/icon-wrought-iron.png" />|[[Wrought Iron]]|
+|<img src="images/icon-wrought-iron-ingot.png" />|[[Wrought Iron]]|
