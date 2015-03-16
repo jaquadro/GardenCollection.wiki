@@ -17,4 +17,6 @@ When using a redstone torch in a lantern, the lantern will emit a redstone signa
 
 If lanterns are not supported underneath by a solid surface, they will self connect to certain blocks like [[lattice|Lattice]] and [[wood posts|Wood Post]] with a short length of [[light chain|Light Chain]].
 
+If the [Colored Lights](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1445251) mod is installed, lanterns with stained glass will emit colored light.  The light for some colored lanterns will be less than light level 15 in this case.
+
 <img src="images/scr-lantern.png" />
