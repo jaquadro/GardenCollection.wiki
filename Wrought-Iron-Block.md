@@ -1,0 +1,2 @@
+<img src="images/rec-wrought-iron-block.png" align="right" />
+Wrought iron blocks are the compressed form of [[wrought iron ingots|Wrought Iron]].  They have a rough, silvery black texture, and the captains of industry with iron to spare may use them purely for decoration.
