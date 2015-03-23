@@ -13,4 +13,8 @@ Wood posts have an unusual connection behavior.  Wood posts stacked single-high 
 
 Wood posts will extend upwards to connect to a torch if one is placed.
 
+#### Mod Compatibility
+
+The [[Garden Trees|Plants and Trees]] module will automatically search for logs registered in the game's ore dictionary and create a corresponding post and fence object for it.
+
 <img src="images/scr-wood-post.png" />
