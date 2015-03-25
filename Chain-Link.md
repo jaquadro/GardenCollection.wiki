@@ -1,0 +1,4 @@
+<img src="images/rec-chain-link.gif" align="right" />
+Chain link is an intermediate crafting item for making [[heavy chain|Heavy Chain]] and [[light chain|Light Chain]].  It may be used in the production of other chain-related products in the future.  Chain link can be crafted from iron, gold, or [[wrought iron|Wrought Iron]].
+
+Iron chain link is crafted with iron nuggets.  While many other mods provide compatible iron nuggets, the mod will provide its own version in the absence of others.  Iron nuggets are created by placing an iron ingot on the crafting table, just as with Vanilla gold nuggets.
