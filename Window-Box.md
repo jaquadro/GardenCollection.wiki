@@ -1,8 +1,8 @@
 <img src="images/rec-window-box.gif" align="right" />
 Window boxes are narrow planters that can be placed on the ground or attached to a wall.  As their name suggests, they make a great accent ledge below windows for placing small plants.  They come in a variety of wood plank styles as well as stone and brick styles.
 
-Window boxes are dynamic, and will connect to each other around corners.  Window boxes can be placed on the top or bottom half of a block, allowing for stepping arrangements.
 <img src="images/rec-window-box-stone.gif" align="right" />
+Window boxes are dynamic, and will connect to each other around corners.  Window boxes can be placed on the top or bottom half of a block, allowing for stepping arrangements.
 
 #### Planting
 
