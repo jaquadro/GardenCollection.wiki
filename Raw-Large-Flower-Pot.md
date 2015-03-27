@@ -4,4 +4,5 @@ A raw large flower pot is the precursor to the [[large flower pot|Large Flower P
 Raw flower pots must be fired in a furnace before they can be used for planting.  Attempting to place soil into one will simply mash it back down into a pile of clay balls.
 
 In the screenshot below, two raw pots have been stamped with a pattern on the pottery table.
+
 <img src="images/scr-raw-large-pot.png" />
