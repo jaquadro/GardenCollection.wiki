@@ -16,4 +16,4 @@ The GardenCore module must always remain enabled, but the other three can be tog
 
 #### Navigation
 
-Use the menu along the footer to quickly jump between the main components of the mod, or pull up the master block and item lists.
+Use the footer menu to quickly jump between the main components of the mod, or pull up the master block and item lists.
