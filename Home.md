@@ -13,3 +13,7 @@ The mod is distributed as a single jar file, but internally is composed for 4 in
 * [[GardenTrees|Plants and Trees]]
 
 The GardenCore module must always remain enabled, but the other three can be toggled off within the Forge mod list accessible from the game's title screen.  This is a quick way to disable large sections of content if you do not wish for it to appear in your world.  This will not just disable recipes, it will also prevent the associated content from being registered.
+
+#### Navigation
+
+Use the menu along the footer to quickly jump between the main components of the mod, or pull up the master block and item lists.
