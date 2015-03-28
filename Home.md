@@ -1,4 +1,4 @@
-<img src="images/header.png" />
+<img src="wiki/images/header.png" />
 
 This is the official **Garden Stuff** wiki.  The entire mod, including the nuances of its blocks and items, is fully documented within these pages.  If you find an error or section that could be expanded, feel free to submit an edit.
 
