@@ -8,7 +8,7 @@ Future updates to lattice will incorporate optional plant content.  Current latt
 
 #### Alternate Crafting
 <img src="images/rec-lattice-moss.png" align="right" />
-Only the iron and wrought iron finishes can be crafted directly. The mossy version of heavy chain can be crafted by surrounding Vanilla vines with 8 iron lattice on the crafting grid.
+Only the iron and [[wrought iron|Wrought Iron]] finishes can be crafted directly. The mossy version of heavy chain can be crafted by surrounding Vanilla vines with 8 iron lattice on the crafting grid.
 
 Rusty lattice can be created by taking iron lattice and "activating" it on a filled cauldron. The water will quickly rust the exposed metal.
 
