@@ -1,1 +1,1 @@
-[[Blocks]] | [[Items]][[Decoration]] | [[Gardening]] [[Plant Containers]] | [[Plants and Trees]]
+[[Decoration]] | [[Gardening]] | [[Plant Containers]] | [[Plants and Trees]]
