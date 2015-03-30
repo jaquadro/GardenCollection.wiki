@@ -12,7 +12,7 @@ Plants can be placed in a window box by clicking on the box's soil with the plan
 
 #### Restrictions
 
-Because of their restrained size, window boxes have a [[size restriction|Plant Arrangements#size-restrictions]] of small plants only.  This limits plant choice to those that will comfortably fit in a quarter block space, like tulips, ferns, and other small flowers.
+As of version 1.5.5, window boxes will accept most plants, but will modify or clip their rendering if they are too large.  "Full" plants, as discussed in [[size restriction|Plant Arrangements#size-restrictions]], are still fully restricted.  Smaller plants will usually produce the best results with window boxes.
 
 <img src="images/scr-window-box.png" /> <img src="images/scr-window-box-2.png" />
 
