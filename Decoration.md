@@ -6,6 +6,7 @@ This module adds decorative blocks that might be found in a garden but have litt
 
 | |Blocks|
 |----|----|
+|<img src="images/icon-bloomery-furnace.png" />|[[Bloomery Furnace]]|
 |<img src="images/icon-garden-lantern.png" />|[[Garden Lantern]]|
 |<img src="images/icon-heavy-chain.png" />|[[Heavy Chain]]|
 |<img src="images/icon-light-chain.png" />|[[Light Chain]]|
