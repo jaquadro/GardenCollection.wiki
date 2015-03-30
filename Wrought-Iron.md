@@ -5,4 +5,4 @@ Wrought iron is a component of [[lanterns|Garden Lantern]], [[fences|Wrought Iro
 
 Wrought iron is produced alloying raw or refined iron with silica slag in a [[bloomery furnace|Bloomery Furnace]].  Ingots are thus produced smelting sand together with iron ingots or iron ore with a wood charcoal heat source.
 
-<img src="images/rec-wrought-iron-ingot-bloomery.gif" align="right" />
+<img src="images/rec-wrought-iron-ingot-bloomery.gif" />
