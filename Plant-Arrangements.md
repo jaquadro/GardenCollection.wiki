@@ -22,7 +22,7 @@ Slots are always arranged in the GUI as if the player was facing north.  If you 
 
 #### Size Restrictions
 
-Most of the blocks that support plants in this mod place restrictions on what slots a particular plant can be placed on.  This prevents very large plants like wheat crops and grass from being embedded in the side of a pot or window box.
+Most of the blocks that support plants in this mod place restrictions on what slots a particular plant can be placed on.  This prevents very large plants like wheat crops from being embedded in the side of a pot or window box.
 
 <img src="images/gui-arrange-template.png" />
 
@@ -31,6 +31,8 @@ For vanilla and mods with explicit compatibility, plants will be categorized as 
 In the template above, the blue slot can accept "Full" plants and anything smaller.  The green slots can accept "Large" plants and anything smaller.  The red slots can only accept "Small" plants.  The orange slot is reserved for plants that can act as a groundcover (like clover or leaves from other mods), or other blocks for decorative purposes.
 
 When highlighting a plant in your inventory, compatible slots in the arrangement GUI will also highlight.
+
+**Note:** As of version 1.5.5, most size restrictions have been lifted.  Most slots previously marked for medium or small plants will now accept up to large.  Full plants, which are usually not using a crossed-square renderer, are still restricted.
 
 #### Growth and Height
 
