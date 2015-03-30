@@ -11,6 +11,8 @@ Stained versions of the medium flower pot corresponding to the 16 Minecraft dyes
 
 #### Restrictions
 
-Medium flower pots have a plant [[size restriction|Plant Arrangements#size-restrictions]] of small or medium sized plants only.
+As of version 1.5.5, medium flower pots will accept most plants.  Plants that use the default renderer or that have been given explicit support by the mod will render slightly different to prevent clipping out the side of the pot.
+
+"Full" sized plants, as discussed in [[size restriction|Plant Arrangements#size-restrictions]], are still restricted.
 
 <img src="images/scr-medium-pot.png" />
