@@ -1,0 +1,2 @@
+<img src="images/rec-charcoal-block.png" align="right" />
+Charcoal blocks are a compressed form of charcoal.  They are equivalent to coal blocks in terms of burn time and are a generic fuel.  Charcoal blocks can be used in [[bloomery furnaces|Bloomery Furnace]].
