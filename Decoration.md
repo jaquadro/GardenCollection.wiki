@@ -12,10 +12,12 @@ This module adds decorative blocks that might be found in a garden but have litt
 |<img src="images/icon-heavy-chain.png" />|[[Heavy Chain]]|
 |<img src="images/icon-light-chain.png" />|[[Light Chain]]|
 |<img src="images/icon-lattice.png" />|[[Lattice]]|
+|<img src="images/icon-moss-brick.png" />|[[Mossy Stone Bricks]]|
 |<img src="images/icon-wrought-iron-block.png" />|[[Wrought Iron Block]]|
 |<img src="images/icon-wrought-iron-fence.png" />|[[Wrought Iron Fence]]|
 
 | |Items|
 |----|----|
 |<img src="images/icon-chain-link.png" />|[[Chain Link]]|
+|<img src="images/icon-moss-paste.png" />|[[Moss Paste]]|
 |<img src="images/icon-wrought-iron-ingot.png" />|[[Wrought Iron]]|
