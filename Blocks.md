@@ -30,5 +30,6 @@
 |<img src="images/icon-heavy-chain.png" />|[[Heavy Chain]]|
 |<img src="images/icon-light-chain.png" />|[[Light Chain]]|
 |<img src="images/icon-lattice.png" />|[[Lattice]]|
+|<img src="images/icon-moss-brick.png" />|[[Mossy Stone Bricks]]|
 |<img src="images/icon-wrought-iron-block.png" />|[[Wrought Iron Block]]|
 |<img src="images/icon-wrought-iron-fence.png" />|[[Wrought Iron Fence]]|
