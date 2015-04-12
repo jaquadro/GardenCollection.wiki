@@ -12,8 +12,9 @@ The current valid light sources are:
 * Vanilla redstone torches
 * Vanilla glowstone dust
 * Twilight Forest fireflies
+* Thaumcraft tallow candles
 
-When using a redstone torch in a lantern, the lantern will emit a redstone signal.
+When using a redstone torch in a lantern, the lantern will emit a redstone signal.  When using Thaumcraft candles in a lantern, the lantern will qualify as an infusion alter stabilizer.
 
 If lanterns are not supported underneath by a solid surface, they will self connect to certain blocks like [[lattice|Lattice]] and [[wood posts|Wood Post]] with a short length of [[light chain|Light Chain]].
 
