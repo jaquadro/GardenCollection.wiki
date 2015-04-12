@@ -15,6 +15,7 @@ While third party mod wood blocks will be detected to create corresponding [[woo
 * Natura
 * Thaumcraft
 * Twilight Forest
+* Witchery
 
 Ornamental trees are recognized by Treecapitator for purposes of chopping them down.
 
