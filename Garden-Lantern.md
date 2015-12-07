@@ -8,6 +8,7 @@ To remove a light source, shift+right-click the lantern with an empty hand.  Bre
 
 The current valid light sources are:
 
+* [[Candles|Candle]]
 * Vanilla torches
 * Vanilla redstone torches
 * Vanilla glowstone dust
