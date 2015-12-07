@@ -1,2 +1,2 @@
 <img src="images/rec-candle.png" align="right" />
-Candles are a crafting resource created from [[Wax]] and string.  They can be used to make [[Candelabras|Candelabra]], or they can be inserted into a [[Lantern]] as a light source.
+Candles are a crafting resource created from [[Wax]] and string.  They can be used to make [[Candelabras|Candelabra]], or they can be inserted into a [[Garden Lantern]] as a light source.
