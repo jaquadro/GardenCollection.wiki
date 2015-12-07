@@ -6,7 +6,7 @@ This module adds the botanical content to the mod, including some plants, trees,
 
 | |Blocks|
 |----|----|
-|<img src="images/icon-candelilla-block.png" />|[[Candelilla|Candelilla_Block]]|
+|<img src="images/icon-candelilla-block.png" />|[[Candelilla Plant]]|
 |<img src="images/icon-devils-ivy.png" />|[[Devil's Ivy|Devils-Ivy]]|
 |<img src="images/icon-pine-sapling.png" />|[[Pine Sapling]]|
 |<img src="images/icon-swamp-sapling.png" />|[[Swamp Sapling]]|
