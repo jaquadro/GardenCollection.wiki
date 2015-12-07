@@ -13,6 +13,7 @@ Gardening is part of the **Garden Core** module, and is always enabled if any of
 |<img src="images/icon-compost.png" />|[[Compost]]|
 |<img src="images/icon-garden-trowel.png" />|[[Garden Trowel]]|
 |<img src="images/icon-soil-test-kit.png" />|[[Soil Test Kit]]|
+|<img src="images/icon-wax.png" />|[[Wax]]|
 
 #### Concepts
 
