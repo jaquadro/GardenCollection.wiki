@@ -13,6 +13,7 @@
 |----|----|
 |<img src="images/icon-candelilla.png" />|[[Candelilla]]|
 |<img src="images/icon-candelilla-seeds.png" />|[[Candelilla Seeds]]|
+
 | |Decoration|
 |----|----|
 |<img src="images/icon-candle.png" />|[[Candle]]|
