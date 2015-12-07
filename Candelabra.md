@@ -7,4 +7,4 @@ Candelabras are flexible, decorative light sources.  They are fashioned from [[C
 
 **Large Candelabras** are made with three candles.  When freestanding or mounted on a lattice, they display five candles.  When hung from a chain, they display four candles.  When attached to a wall, they display three candles.  They emit light at level 15, the same as glowstone.
 
-<img src="images/icon-candelabra.png" />
+<img src="images/scr-candelabra.png" />
