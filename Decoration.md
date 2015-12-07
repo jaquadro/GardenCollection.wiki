@@ -7,6 +7,7 @@ This module adds decorative blocks that might be found in a garden but have litt
 | |Blocks|
 |----|----|
 |<img src="images/icon-bloomery-furnace.png" />|[[Bloomery Furnace]]|
+|<img src="images/icon-candelabra.png" />|[[Candelabra]]|
 |<img src="images/icon-charcoal-block.png" />|[[Charcoal Block]]|
 |<img src="images/icon-garden-lantern.png" />|[[Garden Lantern]]|
 |<img src="images/icon-heavy-chain.png" />|[[Heavy Chain]]|
@@ -15,9 +16,11 @@ This module adds decorative blocks that might be found in a garden but have litt
 |<img src="images/icon-moss-brick.png" />|[[Mossy Stone Bricks]]|
 |<img src="images/icon-wrought-iron-block.png" />|[[Wrought Iron Block]]|
 |<img src="images/icon-wrought-iron-fence.png" />|[[Wrought Iron Fence]]|
+|<img src="images/icon-hoop.png" />|[[Wrought Iron Hoop]]|
 
 | |Items|
 |----|----|
+|<img src="images/icon-candle.png" />|[[Candle]]|
 |<img src="images/icon-chain-link.png" />|[[Chain Link]]|
 |<img src="images/icon-moss-paste.png" />|[[Moss Paste]]|
 |<img src="images/icon-wrought-iron-ingot.png" />|[[Wrought Iron]]|
