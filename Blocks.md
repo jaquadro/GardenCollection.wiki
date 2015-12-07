@@ -15,6 +15,7 @@
 
 | |Plants and Trees|
 |----|----|
+|<img src="images/icon-candelilla-block.png" />|[[Candelilla|Candelilla_Block]]|
 |<img src="images/icon-devils-ivy.png" />|[[Devil's Ivy|Devils-Ivy]]|
 |<img src="images/icon-pine-sapling.png" />|[[Pine Sapling]]|
 |<img src="images/icon-swamp-sapling.png" />|[[Swamp Sapling]]|
@@ -25,6 +26,7 @@
 | |Decoration|
 |----|----|
 |<img src="images/icon-bloomery-furnace.png" />|[[Bloomery Furnace]]|
+|<img src="images/icon-candelabra.png" />|[[Candelabra]]|
 |<img src="images/icon-charcoal-block.png" />|[[Charcoal Block]]|
 |<img src="images/icon-garden-lantern.png" />|[[Garden Lantern]]|
 |<img src="images/icon-heavy-chain.png" />|[[Heavy Chain]]|
@@ -33,3 +35,4 @@
 |<img src="images/icon-moss-brick.png" />|[[Mossy Stone Bricks]]|
 |<img src="images/icon-wrought-iron-block.png" />|[[Wrought Iron Block]]|
 |<img src="images/icon-wrought-iron-fence.png" />|[[Wrought Iron Fence]]|
+|<img src="images/icon-hoop.png" />|[[Wrought Iron Hoop]]|
