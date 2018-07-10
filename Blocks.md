@@ -16,7 +16,7 @@
 | |Plants and Trees|
 |----|----|
 |<img src="images/icon-candelilla-block.png" />|[[Candelilla Plant]]|
-|<img src="images/icon-devils-ivy.png" />|[[Devil's Ivy]]|
+|<img src="images/icon-devils-ivy.png" />|[[Devils-Ivy]]|
 |<img src="images/icon-pine-sapling.png" />|[[Pine Sapling]]|
 |<img src="images/icon-swamp-sapling.png" />|[[Swamp Sapling]]|
 |<img src="images/icon-tall-birch-sapling.png" />|[[Tall Birch Sapling]]|
